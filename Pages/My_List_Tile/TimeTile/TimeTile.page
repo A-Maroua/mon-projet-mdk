@@ -1,0 +1,154 @@
+{
+	"Controls": [
+		{
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable0",
+			"Sections": [
+				{
+					"Controls": [
+						{
+							"Value": false,
+							"_Type": "Control.Type.FormCell.Switch",
+							"_Name": "FormCellSwitch0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'Non_declared')"
+						}
+					],
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"_Type": "Section.Type.FormCell",
+					"_Name": "SectionFormCell0"
+				},
+				{
+					"KeyAndValues": [
+						{
+							"LinkColor": "Caption",
+							"Value": "6",
+							"_Name": "KeyValue0",
+							"KeyName": "$(L,'sum_time')",
+							"Visible": true
+						}
+					],
+					"MaxItemCount": 1,
+					"_Type": "Section.Type.KeyValue",
+					"_Name": "SectionKeyValue0",
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"Layout": {
+						"NumberOfColumns": 1
+					}
+				},
+				{
+					"Header": {
+						"_Name": "SectionHeader0",
+						"UseTopPadding": false,
+						"Caption": "$(L,'Pointage')"
+					},
+					"_Type": "Section.Type.ObjectTable",
+					"Target": "/Athena_PM_Mobility/Rules/My_List_Tile/TimeTileData.js",
+					"_Name": "SectionObjectTable0",
+					"Visible": true,
+					"EmptySection": {
+						"Caption": "$(L,'No_data_found')",
+						"FooterVisible": true
+					},
+					"ObjectCell": {
+						"ContextMenu": {
+							"Items": [],
+							"PerformFirstActionWithFullSwipe": true
+						},
+						"Title": "{Matricule} - {Non_Salarie}",
+						"DisplayDescriptionInMobile": false,
+						"StatusText": "{travail_realise} {Unit}",
+						"PreserveIconStackSpacing": false,
+						"AccessoryType": "none",
+						"Tags": [
+							{
+								"Color": "Grey",
+								"Text": "{Date}"
+							}
+						],
+						"AvatarStack": {
+							"Avatars": [],
+							"ImageIsCircular": true,
+							"ImageHasBorder": false
+						},
+						"AvatarGrid": {
+							"Avatars": [],
+							"ImageIsCircular": true
+						},
+						"Selected": false
+					},
+					"DataPaging": {
+						"ShowLoadingIndicator": false,
+						"PageSize": 50
+					},
+					"HighlightSelectedItem": false,
+					"Selection": {
+						"ExitOnLastDeselect": true,
+						"LongPressToEnable": "None",
+						"Mode": "None"
+					}
+				}
+			]
+		}
+	],
+	"_Type": "Page",
+	"_Name": "TimeTile",
+	"Caption": "$(L,'Time_tile')",
+	"PrefersLargeCaption": false,
+	"ActionBar": {
+		"Items": [
+			{
+				"_Name": "ActionBarItem0",
+				"Caption": "",
+				"Icon": "sap-icon://connected",
+				"Position": "Left",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "/Athena_PM_Mobility/Rules/ConnectivityStatus.js"
+			},
+			{
+				"_Name": "ActionBarItem2",
+				"Caption": "",
+				"Icon": "sap-icon://save",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon",
+				"OnPress": "/Athena_PM_Mobility/Rules/My_List_Tile/Save_Time.js"
+			},
+			{
+				"_Name": "ActionBarItem1",
+				"Caption": "",
+				"Icon": "sap-icon://synchronize",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon",
+				"OnPress": "/Athena_PM_Mobility/Actions/Service/SyncStartedMessage.action"
+			}
+		],
+		"_Name": "ActionBar1"
+	},
+	"ToolBar": {
+		"Items": [
+			{
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "ToolbarItem0",
+				"Caption": "$(L,'Ajout_pointage')",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"Style": "",
+				"OnPress": "/Athena_PM_Mobility/Actions/My_List_Tile/navToPointageCreatePage.action"
+			}
+		],
+		"Visible": true
+	}
+}

@@ -1,0 +1,119 @@
+{
+	"Controls": [
+		{
+			"_Type": "Control.Type.FormCellContainer",
+			"_Name": "FormCellContainer0",
+			"Sections": [
+				{
+					"Controls": [
+						{
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"_Name": "FormCellSimpleProperty0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'Matricule')",
+							"KeyboardType": "Number",
+							"AlternateInput": "Barcode",
+							"Enabled": true
+						},
+						{
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"_Name": "FormCellSimpleProperty2",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'NameEmployee')",
+							"KeyboardType": "Default",
+							"Enabled": true
+						},
+						{
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"_Name": "FormCellSimpleProperty4",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'WorkDone')",
+							"KeyboardType": "Default",
+							"Enabled": true
+						},
+						{
+							"Value": "H",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"_Name": "FormCellSimpleProperty3",
+							"IsEditable": false,
+							"IsVisible": true,
+							"Caption": "$(L,'unit')",
+							"Enabled": true
+						},
+						{
+							"_Type": "Control.Type.FormCell.DatePicker",
+							"_Name": "FormCellDatePicker0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'Date')",
+							"Mode": "Date"
+						}
+					],
+					"Visible": true
+				}
+			]
+		}
+	],
+	"_Type": "Page",
+	"_Name": "Pointage_create",
+	"Caption": "$(L,'Ajout_pointage')",
+	"ActionBar": {
+		"Items": [
+			{
+				"_Name": "ActionBarItem0",
+				"Caption": "",
+				"Icon": "sap-icon://connected",
+				"Position": "Left",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "/Athena_PM_Mobility/Rules/ConnectivityStatus.js"
+			},
+			{
+				"_Name": "ActionBarItem1",
+				"Caption": "",
+				"Icon": "sap-icon://synchronize",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon"
+			}
+		],
+		"_Name": "ActionBar1"
+	},
+	"ToolBar": {
+		"Items": [
+			{
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "ToolbarItem0",
+				"Caption": "$(L,'cancel')",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"Style": "",
+				"OnPress": "/Athena_PM_Mobility/Actions/ClosePage.action"
+			},
+			{
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "FlexibleSpace1",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"SystemItem": "FlexibleSpace"
+			},
+			{
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "ToolbarItem1",
+				"Caption": "$(L,'save')",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"Style": "",
+				"OnPress": "/Athena_PM_Mobility/Rules/My_List_Tile/CreatePointage.js"
+			}
+		],
+		"Visible": true
+	}
+}

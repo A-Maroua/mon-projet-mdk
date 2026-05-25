@@ -1,0 +1,8 @@
+{
+    "_Type": "Action.Type.ApplicationUpdate",
+    "ActionResult": {
+        "_Name": "AppUpdate"
+    },
+    "OnFailure": "/Athena_PM_Mobility/Rules/AppUpdateFailure.js",
+    "OnSuccess": "/Athena_PM_Mobility/Rules/AppUpdateSuccess.js"
+}

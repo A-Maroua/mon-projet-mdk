@@ -1,0 +1,10 @@
+{
+	"_Type": "Action.Type.Message",
+	"ActionResult": {
+		"_Name": "PointMesureNavigationMessage"
+	},
+	"Message": "$(L,'confirm_op_message')",
+	"OKCaption": "$(L,'oui')",
+	"OnOK": "/Athena_PM_Mobility/Rules/My_List_Tile/RefreshList.js",
+	"CancelCaption": "$(L,'cancel')"
+}

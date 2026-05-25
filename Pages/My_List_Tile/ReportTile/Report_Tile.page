@@ -1,0 +1,67 @@
+{
+	"Controls": [
+		{
+			"_Type": "Control.Type.FormCellContainer",
+			"_Name": "FormCellContainer0",
+			"Sections": [
+				{
+					"Controls": [
+						{
+							"Value": false,
+							"_Type": "Control.Type.FormCell.Switch",
+							"_Name": "FormCellSwitch0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'None')"
+						},
+						{
+							"_Type": "Control.Type.FormCell.Note",
+							"_Name": "FormCellNote0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"PlaceHolder": "$(L,'Report_Note')",
+							"Enabled": true
+						}
+					],
+					"Visible": true
+				}
+			]
+		}
+	],
+	"_Type": "Page",
+	"_Name": "Report_Tile",
+	"Caption": "$(L,'Report_Tile')",
+	"ActionBar": {
+		"Items": [
+			{
+				"_Name": "ActionBarItem0",
+				"Caption": "",
+				"Icon": "sap-icon://connected",
+				"Position": "Left",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "/Athena_PM_Mobility/Rules/ConnectivityStatus.js"
+			},
+			{
+				"_Name": "ActionBarItem2",
+				"Caption": "",
+				"Icon": "sap-icon://save",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"OnPress": "/Athena_PM_Mobility/Rules/My_List_Tile/Save_Report.js"
+			},
+			{
+				"_Name": "ActionBarItem1",
+				"Caption": "",
+				"Icon": "sap-icon://synchronize",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon",
+				"OnPress": "/Athena_PM_Mobility/Actions/Service/SyncStartedMessage.action"
+			}
+		],
+		"_Name": "ActionBar1"
+	}
+}

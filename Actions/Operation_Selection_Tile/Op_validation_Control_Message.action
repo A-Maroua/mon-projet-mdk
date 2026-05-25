@@ -1,0 +1,8 @@
+{
+	"_Type": "Action.Type.Message",
+	"ActionResult": {
+		"_Name": "Op_validation_Control_Message"
+	},
+	"Message": "$(L,'multi_select_message')",
+	"OKCaption": "$(L,'oui')"
+}

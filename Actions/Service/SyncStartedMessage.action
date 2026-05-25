@@ -1,0 +1,8 @@
+{
+    "Message": "Upload in progress...",
+    "CompletionMessage": "Sync completed",
+    "CompletionTimeout": 7,
+    "OnSuccess": "/Athena_PM_Mobility/Actions/Service/UploadOffline.action",
+    "OnFailure": "/Athena_PM_Mobility/Actions/Service/SyncFailureMessage.action",
+    "_Type": "Action.Type.ProgressBanner"
+}

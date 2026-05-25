@@ -1,0 +1,9 @@
+{
+    "Service": "/Athena_PM_Mobility/Services/PM_Mobility_Athena.service",
+    "_Type": "Action.Type.OfflineOData.Upload",
+    "ActionResult": {
+        "_Name": "sync"
+    },
+    "OnSuccess": "/Athena_PM_Mobility/Actions/Service/DownloadStartedMessage.action",
+    "OnFailure": "/Athena_PM_Mobility/Actions/Service/SyncFailureMessage.action"
+}

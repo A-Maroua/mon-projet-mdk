@@ -1,0 +1,13 @@
+{
+    "Service": "/Athena_PM_Mobility/Services/PM_Mobility_Athena.service",
+    "DefiningRequests": [{
+        "Name": "ReportSet",
+        "Query": "ReportSet"
+    }],
+    "_Type": "Action.Type.OfflineOData.Download",
+    "ActionResult": {
+        "_Name": "sync"
+    },
+    "OnFailure": "/Athena_PM_Mobility/Actions/Service/SyncFailureMessage.action",
+    "OnSuccess": "/Athena_PM_Mobility/Rules/ErrorArchive/ErrorArchive_CheckForSyncError.js"
+}

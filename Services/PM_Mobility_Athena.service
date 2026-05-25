@@ -1,0 +1,6 @@
+{
+	"DestinationName": "PM_Mobility_Athena",
+	"OfflineEnabled": true,
+	"SourceType": "Mobile",
+	"RestService": false
+}

@@ -1,0 +1,8 @@
+{
+	"_Type": "Action.Type.Message",
+	"ActionResult": {
+		"_Name": "DetailDatesValidation"
+	},
+	"Message": "$(L,'valid_date')",
+	"OKCaption": "$(L,'oui')"
+}

@@ -1,0 +1,10 @@
+{
+	"_Type": "Action.Type.Navigation",
+	"ActionResult": {
+		"_Name": "navToReleveCreatePage"
+	},
+	"PageToOpen": "/Athena_PM_Mobility/Pages/My_List_Tile/Releve_create.page",
+	"ModalPage": true,
+	"ModalPageFullscreen": false,
+	"NavigationType": "Cross"
+}

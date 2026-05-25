@@ -1,0 +1,8 @@
+{
+	"_Type": "Action.Type.Message",
+	"ActionResult": {
+		"_Name": "OperationSelectionVerifyConn"
+	},
+	"Message": "$(L,'verif_conn')",
+	"OKCaption": "$(L,'oui')"
+}

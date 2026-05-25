@@ -1,0 +1,17 @@
+{
+	"_Type": "Action.Type.ODataService.Initialize",
+	"ActionResult": {
+		"_Name": "init"
+	},
+	"OnFailure": "/Athena_PM_Mobility/Actions/Service/InitializeOfflineFailureMessage.action",
+	"OnSuccess": "/Athena_PM_Mobility/Actions/Service/InitializeOfflineSuccessMessage.action",
+	"ShowActivityIndicator": true,
+	"ActivityIndicatorText": "Downloading...",
+	"Service": "/Athena_PM_Mobility/Services/PM_Mobility_Athena.service",
+	"DefiningRequests": [
+		{
+			"Name": "ReportSet",
+			"Query": "ReportSet"
+		}
+	]
+}

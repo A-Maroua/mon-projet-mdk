@@ -1,0 +1,250 @@
+{
+	"Controls": [
+		{
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable0",
+			"Sections": [
+				{
+					"Controls": [
+						{
+							"_Type": "Control.Type.FormCell.SegmentedControl",
+							"_Name": "FormCellSegmentedControl0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "Statut",
+							"ApportionsSegmentWidthsByContent": false,
+							"Segments": [
+								"$(L,'Done')",
+								"$(L,'Partly_done')",
+								"$(L,'Not_Done')"
+							]
+						}
+					],
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"_Type": "Section.Type.FormCell",
+					"_Name": "SectionFormCell0"
+				},
+				{
+					"Header": {
+						"_Name": "SectionHeader1",
+						"UseTopPadding": false,
+						"Caption": "$(L,'doc_title')"
+					},
+					"Footer": {
+						"_Name": "SectionFooter1",
+						"Caption": "$(L,'Saisir_mesure')",
+						"FooterStyle": "attribute",
+						"Visible": true,
+						"OnPress": "/Athena_PM_Mobility/Actions/My_List_Tile/naToPointMesureList.action",
+						"UseBottomPadding": false
+					},
+					"_Type": "Section.Type.ObjectTable",
+					"Target": "/Athena_PM_Mobility/Rules/My_List_Tile/Sous_OP_Data.js",
+					"_Name": "SectionObjectTable1",
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"ObjectCell": {
+						"ContextMenu": {
+							"Items": [],
+							"PerformFirstActionWithFullSwipe": true
+						},
+						"Title": "{ActionNum} - {ActionDesc}",
+						"Description": "{repere}",
+						"DisplayDescriptionInMobile": true,
+						"PreserveIconStackSpacing": false,
+						"AccessoryType": "none",
+						"AccessoryButtonIcon": "/Athena_PM_Mobility/Images/done.png",
+						"Tags": [
+							{
+								"Color": "Grey",
+								"Text": "{Casier}"
+							}
+						],
+						"AvatarStack": {
+							"Avatars": [],
+							"ImageIsCircular": true,
+							"ImageHasBorder": false
+						},
+						"AvatarGrid": {
+							"Avatars": [],
+							"ImageIsCircular": true
+						},
+						"OnPress": "/Athena_PM_Mobility/Rules/My_List_Tile/SaisirPointMesure.js",
+						"OnAccessoryButtonPress": "/Athena_PM_Mobility/Rules/My_List_Tile/OnPressStatusIcon.js",
+						"Selected": false
+					},
+					"DataPaging": {
+						"ShowLoadingIndicator": false,
+						"PageSize": 50
+					},
+					"HighlightSelectedItem": false,
+					"Selection": {
+						"ExitOnLastDeselect": true,
+						"LongPressToEnable": "None",
+						"Mode": "None"
+					}
+				},
+				{
+					"Header": {
+						"_Name": "SectionHeader0",
+						"UseTopPadding": false,
+						"Caption": "$(L,'material_table_title')"
+					},
+					"_Type": "Section.Type.ObjectTable",
+					"Target": "/Athena_PM_Mobility/Rules/My_List_Tile/MaterialData.js",
+					"_Name": "SectionObjectTable0",
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"ObjectCell": {
+						"ContextMenu": {
+							"Items": [],
+							"PerformFirstActionWithFullSwipe": true
+						},
+						"Title": "{Article}",
+						"Subhead": "{designation}",
+						"Description": "{res}",
+						"DisplayDescriptionInMobile": true,
+						"StatusText": "{cons} {Unit}",
+						"PreserveIconStackSpacing": false,
+						"AccessoryType": "none",
+						"Tags": [],
+						"AvatarStack": {
+							"Avatars": [],
+							"ImageIsCircular": true,
+							"ImageHasBorder": false
+						},
+						"AvatarGrid": {
+							"Avatars": [],
+							"GridMax": 1,
+							"ImageIsCircular": true
+						},
+						"Selected": false
+					},
+					"DataPaging": {
+						"ShowLoadingIndicator": false,
+						"PageSize": 50
+					},
+					"HighlightSelectedItem": false,
+					"Selection": {
+						"ExitOnLastDeselect": true,
+						"LongPressToEnable": "None",
+						"Mode": "None"
+					}
+				},
+				{
+					"Controls": [
+						{
+							"Header": {
+								"_Name": "SectionHeader3",
+								"UseTopPadding": false,
+								"Caption": "$(L,'material_table_title')"
+							},
+							"_Type": "Control.Type.FormCell.Note",
+							"_Name": "FormCellNote1",
+							"IsEditable": true,
+							"IsVisible": true,
+							"PlaceHolder": "$(L,'CommentPlaceHolder')",
+							"Enabled": true
+						},
+						{
+							"Value": true,
+							"_Type": "Control.Type.FormCell.Switch",
+							"_Name": "FormCellSwitch0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'Impact_Quality')",
+							"OnValueChange": "/Athena_PM_Mobility/Rules/My_List_Tile/PreventiveSwitchAction.js"
+						},
+						{
+							"_Type": "Control.Type.FormCell.Note",
+							"_Name": "FormCellNote0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"PlaceHolder": "$(L,'ActionPlanPlaceHolder')",
+							"Enabled": true
+						},
+						{
+							"_Type": "Control.Type.FormCell.SegmentedControl",
+							"_Name": "FormCellSegmentedControl1",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'Support')",
+							"OnValueChange": "/Athena_PM_Mobility/Rules/My_List_Tile/switchSegmentedPreventive.js",
+							"ApportionsSegmentWidthsByContent": false,
+							"Segments": [
+								"$(L,'Avis')",
+								"$(L,'change_control')",
+								"$(L,'Anomalie')"
+							]
+						},
+						{
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"_Name": "FormCellSimpleProperty0",
+							"IsEditable": false,
+							"IsVisible": true,
+							"Caption": "$(L,'N')",
+							"KeyboardType": "Number",
+							"AlternateInput": "Barcode",
+							"Enabled": true
+						}
+					],
+					"Header": {
+						"_Name": "SectionHeader2",
+						"UseTopPadding": false,
+						"Caption": "$(L,'Comment_Note')"
+					},
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"_Type": "Section.Type.FormCell",
+					"_Name": "SectionFormCell1"
+				}
+			]
+		}
+	],
+	"_Type": "Page",
+	"_Name": "PreventiveActionsTile",
+	"Caption": "$(L,'Preventive_Actions_Tile')",
+	"PrefersLargeCaption": true,
+	"ActionBar": {
+		"Items": [
+			{
+				"_Name": "ActionBarItem0",
+				"Caption": "",
+				"Icon": "sap-icon://connected",
+				"Position": "Left",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "/Athena_PM_Mobility/Rules/ConnectivityStatus.js"
+			},
+			{
+				"_Name": "ActionBarItem2",
+				"Caption": "",
+				"Icon": "sap-icon://save",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon",
+				"OnPress": "/Athena_PM_Mobility/Rules/My_List_Tile/Pre_Actions_Save.js"
+			},
+			{
+				"_Name": "ActionBarItem1",
+				"Caption": "",
+				"Icon": "sap-icon://synchronize",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"OnPress": "/Athena_PM_Mobility/Actions/Service/SyncStartedMessage.action"
+			}
+		],
+		"_Name": "ActionBar1"
+	}
+}

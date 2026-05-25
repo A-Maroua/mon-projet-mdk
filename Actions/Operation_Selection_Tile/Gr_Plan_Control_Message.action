@@ -1,0 +1,9 @@
+{
+	"_Type": "Action.Type.Message",
+	"ActionResult": {
+		"_Name": "Gr_Plan_Control_Message"
+	},
+	"Message": "$(L,'GP_control_message')",
+	"OKCaption": "$(L,'oui')",
+	"OnOK": "/Athena_PM_Mobility/Rules/Operation_Selection_Tile/ValidationMessage.js"
+}

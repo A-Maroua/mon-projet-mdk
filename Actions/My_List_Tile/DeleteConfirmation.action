@@ -1,0 +1,7 @@
+{
+	"_Type": "Action.Type.Message",
+	"Message": "$(L,'delete_entity')",
+	"Title": "$(L,'delete_confirmation')",
+	"OKCaption": "$(L,'oui')",
+	"CancelCaption": "$(L,'cancel')"
+}

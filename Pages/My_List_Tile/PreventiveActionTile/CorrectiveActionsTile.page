@@ -1,0 +1,123 @@
+{
+	"Controls": [
+		{
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable0",
+			"Sections": [
+				{
+					"Controls": [
+						{
+							"_Type": "Control.Type.FormCell.Note",
+							"_Name": "FormCellNote0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"PlaceHolder": "$(L,'CommentPlaceHolder')",
+							"Enabled": true
+						},
+						{
+							"Value": false,
+							"_Type": "Control.Type.FormCell.Switch",
+							"_Name": "FormCellSwitch0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'Impact_Quality')",
+							"OnValueChange": "/Athena_PM_Mobility/Rules/My_List_Tile/CorrectiveSwitchAction.js"
+						},
+						{
+							"_Type": "Control.Type.FormCell.Note",
+							"_Name": "FormCellNote1",
+							"IsEditable": false,
+							"IsVisible": true,
+							"PlaceHolder": "$(L,'ActionPlanPlaceHolder')",
+							"Enabled": true
+						},
+						{
+							"_Type": "Control.Type.FormCell.SegmentedControl",
+							"_Name": "FormCellSegmentedControl0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'Support')",
+							"OnValueChange": "/Athena_PM_Mobility/Rules/My_List_Tile/switchSegmentedCorrective.js",
+							"ApportionsSegmentWidthsByContent": false,
+							"Segments": [
+								"$(L,'Avis')",
+								"$(L,'change_control')",
+								"$(L,'Anomalie')"
+							]
+						},
+						{
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"_Name": "FormCellSimpleProperty0",
+							"IsEditable": false,
+							"IsVisible": true,
+							"Caption": "$(L,'N')",
+							"PlaceHolder": "PlaceHolder",
+							"Enabled": true
+						}
+					],
+					"Header": {
+						"_Name": "SectionHeader0",
+						"UseTopPadding": false,
+						"Caption": "$(L,'List_plan')"
+					},
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"_Type": "Section.Type.FormCell",
+					"_Name": "SectionFormCell0"
+				},
+				{
+					"Layout": {
+						"LayoutType": "Vertical",
+						"HorizontalAlignment": "Leading"
+					},
+					"_Type": "Section.Type.ButtonTable",
+					"_Name": "SectionButtonTable0",
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"Buttons": []
+				}
+			]
+		}
+	],
+	"_Type": "Page",
+	"_Name": "CorrectiveActionsTile",
+	"Caption": "$(L,'CorrectiveActions')",
+	"PrefersLargeCaption": true,
+	"ActionBar": {
+		"Items": [
+			{
+				"_Name": "ActionBarItem0",
+				"Caption": "",
+				"Icon": "sap-icon://connected",
+				"Position": "Left",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "/Athena_PM_Mobility/Rules/ConnectivityStatus.js"
+			},
+			{
+				"_Name": "ActionBarItem2",
+				"Caption": "",
+				"Icon": "sap-icon://save",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon"
+			},
+			{
+				"_Name": "ActionBarItem1",
+				"Caption": "",
+				"Icon": "sap-icon://synchronize",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon",
+				"OnPress": "/Athena_PM_Mobility/Actions/Service/SyncStartedMessage.action"
+			}
+		],
+		"_Name": "ActionBar1"
+	}
+}

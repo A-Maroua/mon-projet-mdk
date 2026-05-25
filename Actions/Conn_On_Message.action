@@ -1,0 +1,7 @@
+{
+	"_Type": "Action.Type.ToastMessage",
+	"ActionResult": {
+		"_Name": "Conn_On_Message"
+	},
+	"Message": "$(L,'conn_on_message')"
+}

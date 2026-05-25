@@ -1,0 +1,269 @@
+{
+	"Controls": [
+		{
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable0",
+			"Sections": [
+				{
+					"ObjectHeader": {
+						"Subhead": "{Subhead} - {Description}",
+						"Description": "{Substatus}",
+						"StatusText": "{Status}",
+						"SubstatusText": "{Tag}",
+						"HeadlineText": "{Title} - {Footnote}",
+						"StatusPosition": "Stacked",
+						"StatusImagePosition": "Leading",
+						"SubstatusImagePosition": "Leading",
+						"Styles": {
+							"SubstatusText": "/Athena_PM_Mobility/Rules/My_List_Tile/StyeStartDate.js"
+						}
+					},
+					"_Type": "Section.Type.ObjectHeader",
+					"_Name": "SectionObjectHeader0",
+					"Visible": true
+				},
+				{
+					"Controls": [
+						{
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"_Name": "FormCellSimpleProperty0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'intervenant')",
+							"KeyboardType": "Default",
+							"AlternateInput": "None",
+							"Enabled": true
+						},
+						{
+							"Value": "/Athena_PM_Mobility/Rules/My_List_Tile/OuvertureSDate.js",
+							"_Type": "Control.Type.FormCell.DatePicker",
+							"_Name": "FormCellDatePicker2",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'StartDate')",
+							"Mode": "Date"
+						},
+						{
+							"Value": "/Athena_PM_Mobility/Rules/My_List_Tile/OuvertureSTime.js",
+							"_Type": "Control.Type.FormCell.DatePicker",
+							"_Name": "FormCellDatePicker3",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'StartHour')",
+							"Mode": "Time"
+						}
+					],
+					"Header": {
+						"_Name": "SectionHeader1",
+						"UseTopPadding": false,
+						"Caption": "$(L,'Opening_tile')"
+					},
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"_Type": "Section.Type.FormCell",
+					"_Name": "SectionFormCell1"
+				},
+				{
+					"_Type": "Section.Type.ObjectCardCollection",
+					"_Name": "SectionObjectCardCollection0",
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"Cards": [
+						{
+							"_Type": "Control.Type.ObjectCard",
+							"_Name": "ObjectCard0",
+							"Visible": true,
+							"Title": "$(L,'Preventive_Actions_Tile')",
+							"Subhead": "{PStatus}",
+							"DetailImage": "/Athena_PM_Mobility/Rules/My_List_Tile/AlertIcon.js",
+							"DetailImageIsCircular": false,
+							"OnPress": "/Athena_PM_Mobility/Actions/My_List_Tile/navToPreventiveActionsTile.action",
+							"OverflowButtons": "/Athena_PM_Mobility/Rules/My_List_Tile/OverflowButtonsData.js",
+							"PrimaryAction": {
+								"Style": "",
+								"Title": "Primary",
+								"Visible": false
+							},
+							"SecondaryAction": {
+								"Style": "",
+								"Title": "Secondary",
+								"Visible": false
+							},
+							"Styles": {
+								"Subhead": "/Athena_PM_Mobility/Rules/My_List_Tile/StatusStyle.js"
+							}
+						},
+						{
+							"_Type": "Control.Type.ObjectCard",
+							"_Name": "ObjectCard4",
+							"Visible": true,
+							"Title": "$(L,'Report_Tile')",
+							"Subhead": "$(L,'None')",
+							"DetailImageIsCircular": false,
+							"OnPress": "/Athena_PM_Mobility/Actions/My_List_Tile/navToReportTile.action",
+							"OverflowButtons": [
+								{
+									"_Name": "ObjectCard4OverflowButtons0",
+									"Image": "sap-icon://accept",
+									"Style": "Normal",
+									"Title": "$(L,'None')",
+									"Visible": true
+								}
+							],
+							"PrimaryAction": {
+								"Style": "",
+								"Title": "Primary",
+								"Visible": false
+							},
+							"SecondaryAction": {
+								"Style": "",
+								"Title": "Secondary",
+								"Visible": false
+							}
+						},
+						{
+							"_Type": "Control.Type.ObjectCard",
+							"_Name": "ObjectCard1",
+							"Visible": true,
+							"Title": "$(L,'Time_tile')",
+							"Subhead": "Déclaré",
+							"DetailImageIsCircular": false,
+							"OnPress": "/Athena_PM_Mobility/Actions/My_List_Tile/navToTileTile.action",
+							"OverflowButtons": [
+								{
+									"_Name": "ObjectCard1OverflowButtons0",
+									"Image": "",
+									"Style": "Normal",
+									"Title": "$(L,'Non_declared')",
+									"Visible": true
+								}
+							],
+							"PrimaryAction": {
+								"Style": "",
+								"Title": "Primary",
+								"Visible": false
+							},
+							"SecondaryAction": {
+								"Style": "",
+								"Title": "Secondary",
+								"Visible": false
+							},
+							"Styles": {
+								"Subhead": "statusDone"
+							}
+						}
+					],
+					"Layout": {
+						"LayoutType": "Vertical"
+					}
+				},
+				{
+					"Controls": [
+						{
+							"Value": "/Athena_PM_Mobility/Rules/My_List_Tile/ConclusionEDate.js",
+							"_Type": "Control.Type.FormCell.DatePicker",
+							"_Name": "FormCellDatePicker1",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'EndDate')",
+							"Mode": "Date"
+						},
+						{
+							"Value": "/Athena_PM_Mobility/Rules/My_List_Tile/OuvertureETime.js",
+							"_Type": "Control.Type.FormCell.DatePicker",
+							"_Name": "FormCellDatePicker0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Caption": "$(L,'Hour')",
+							"Mode": "Time"
+						}
+					],
+					"Header": {
+						"_Name": "SectionHeader0",
+						"UseTopPadding": false,
+						"Caption": "$(L,'Conclusion_tile')"
+					},
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"_Type": "Section.Type.FormCell",
+					"_Name": "SectionFormCell0"
+				}
+			]
+		}
+	],
+	"_Type": "Page",
+	"_Name": "OPDetail",
+	"Caption": "$(L,'Detail_tile') {Title}-{Subhead}",
+	"PrefersLargeCaption": false,
+	"ActionBar": {
+		"Items": [
+			{
+				"_Name": "ActionBarItem0",
+				"Caption": "",
+				"Icon": "sap-icon://connected",
+				"Position": "Left",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "/Athena_PM_Mobility/Rules/ConnectivityStatus.js"
+			},
+			{
+				"_Name": "ActionBarItem2",
+				"Caption": "",
+				"Icon": "sap-icon://save",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon",
+				"OnPress": "/Athena_PM_Mobility/Rules/My_List_Tile/SaveDetails.js"
+			},
+			{
+				"_Name": "ActionBarItem1",
+				"Caption": "",
+				"Icon": "sap-icon://synchronize",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon",
+				"OnPress": "/Athena_PM_Mobility/Actions/Service/SyncStartedMessage.action"
+			}
+		],
+		"_Name": "ActionBar1"
+	},
+	"ToolBar": {
+		"Items": [
+			{
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "ToolbarItem0",
+				"Caption": "$(L,'DefinitelyFinished')",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"Style": ""
+			},
+			{
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "FlexibleSpace1",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"SystemItem": "FlexibleSpace"
+			},
+			{
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "ToolbarItem1",
+				"Caption": "$(L,'TemporarilyTerminated')",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"Style": ""
+			}
+		],
+		"Visible": true
+	}
+}

@@ -1,0 +1,141 @@
+{
+	"Controls": [
+		{
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable0",
+			"Sections": [
+				{
+					"_Type": "Section.Type.ObjectTable",
+					"Target": {
+						"Service": "/Athena_PM_Mobility/Services/PM_Mobility_Athena.service",
+						"EntitySet": "OperationSet"
+					},
+					"_Name": "SectionObjectTable0",
+					"Visible": true,
+					"EmptySection": {
+						"Caption": "$(L,'NoOperationFound')",
+						"FooterVisible": true,
+						"Style": "EmptyKeyValueSectionCaption"
+					},
+					"ObjectCell": {
+						"ContextMenu": {
+							"Items": [],
+							"PerformFirstActionWithFullSwipe": true
+						},
+						"Title": "{OrderNum} - {OrderDesc}",
+						"Subhead": "{OpNum} - {OpDesc}",
+						"Footnote": "{OrderType}",
+						"Description": "{CodeFL}",
+						"DisplayDescriptionInMobile": true,
+						"StatusText": "{WorkCenter}",
+						"SubstatusText": "{SDateFrom}",
+						"PreserveIconStackSpacing": false,
+						"AccessoryType": "none",
+						"Tags": [],
+						"AvatarStack": {
+							"Avatars": [
+								{
+									"Image": "/Athena_PM_Mobility/Images/OIP.jpg",
+									"ImageText": "⚙️",
+									"Style": "icon3"
+								}
+							],
+							"ImageIsCircular": true,
+							"ImageHasBorder": false,
+							"OverflowToGrid": {
+								"Enabled": false,
+								"ImageIsCircular": false
+							}
+						},
+						"AvatarGrid": {
+							"Avatars": [],
+							"ImageIsCircular": true
+						},
+						"Styles": {
+							"SubstatusText": "/Athena_PM_Mobility/Rules/Operation_Selection_Tile/StyleStartDate.js",
+							"Icons": "avatar_back"
+						},
+						"Selected": false
+					},
+					"Search": {
+						"Enabled": true,
+						"Placeholder": "$(L,'SearchHolder')"
+					},
+					"DataPaging": {
+						"ShowLoadingIndicator": false,
+						"LoadingIndicatorText": ""
+					},
+					"HighlightSelectedItem": false,
+					"Selection": {
+						"Mode": "Multiple",
+						"LongPressToEnable": "None",
+						"ExitOnLastDeselect": false
+					}
+				}
+			]
+		}
+	],
+	"_Type": "Page",
+	"_Name": "SelectionOperations",
+	"Caption": "$(L,'Operation_list')",
+	"PrefersLargeCaption": true,
+	"ActionBar": {
+		"Items": [
+			{
+				"_Name": "ActionBarItem0",
+				"Caption": "",
+				"Icon": "sap-icon://connected",
+				"Position": "Left",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "/Athena_PM_Mobility/Rules/ConnectivityStatus.js"
+			},
+			{
+				"_Name": "ActionBarItem1",
+				"Caption": "",
+				"Icon": "sap-icon://synchronize",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon",
+				"OnPress": "/Athena_PM_Mobility/Actions/Service/SyncStartedMessage.action"
+			}
+		],
+		"_Name": "ActionBar1"
+	},
+	"ToolBar": {
+		"Items": [
+			{
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "ToolbarItem0",
+				"Caption": "$(L,'OperationButton')",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"ItemType": "Normal",
+				"Style": "button",
+				"OnPress": "/Athena_PM_Mobility/Rules/Operation_Selection_Tile/LockOperations.js"
+			},
+			{
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "FlexibleSpace1",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"SystemItem": "FlexibleSpace"
+			},
+			{
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "ToolbarItem1",
+				"Caption": "$(L,'WorkOrderButton')",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"ItemType": "Normal",
+				"Style": "Caption",
+				"OnPress": "/Athena_PM_Mobility/Rules/Operation_Selection_Tile/LockOperations.js"
+			}
+		],
+		"Visible": true
+	}
+}

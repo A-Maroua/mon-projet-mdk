@@ -1,0 +1,214 @@
+{
+	"Controls": [
+		{
+			"_Type": "Control.Type.FormCellContainer",
+			"_Name": "FormCellContainer0",
+			"Sections": [
+				{
+					"Controls": [
+						{
+							"validationProperties": {
+								"SeparatorIsHidden": false
+							},
+							"_Type": "Control.Type.FormCell.ListPicker",
+							"_Name": "FormCellListPicker0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Styles": {
+								"Caption": "Caption"
+							},
+							"AllowMultipleSelection": true,
+							"AllowEmptySelection": true,
+							"Caption": "$(L,'OrderType')",
+							"DataPaging": {
+								"ShowLoadingIndicator": true,
+								"LoadingIndicatorText": "$(L,'LoadingIndicator')",
+								"PageSize": 10
+							},
+							"PickerPrompt": "$(L,'PickerPrompt')",
+							"IsSelectedSectionEnabled": true,
+							"AllowDefaultValueIfOneItem": false,
+							"Search": {
+								"Enabled": true,
+								"Placeholder": "$(L,'SearchHolder')"
+							},
+							"PickerItems": "/Athena_PM_Mobility/Rules/Operation_Selection_Tile/OrderTypeData.js"
+						},
+						{
+							"_Type": "Control.Type.FormCell.ListPicker",
+							"_Name": "FormCellListPicker1",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Styles": {
+								"Caption": "Caption"
+							},
+							"AllowMultipleSelection": true,
+							"AllowEmptySelection": true,
+							"Caption": "$(L,'OrderNum')",
+							"DataPaging": {
+								"ShowLoadingIndicator": true,
+								"LoadingIndicatorText": "$(L,'LoadingIndicator')",
+								"PageSize": 10
+							},
+							"PickerPrompt": "$(L,'PickerPrompt')",
+							"IsSelectedSectionEnabled": true,
+							"AllowDefaultValueIfOneItem": false,
+							"Search": {
+								"Enabled": true,
+								"Placeholder": "$(L,'SearchHolder')",
+								"BarcodeScanner": true
+							},
+							"PickerItems": "/Athena_PM_Mobility/Rules/Operation_Selection_Tile/OrderNumData.js"
+						},
+						{
+							"validationProperties": {
+								"SeparatorIsHidden": true,
+								"ValidationViewIsHidden": true
+							},
+							"_Type": "Control.Type.FormCell.ListPicker",
+							"_Name": "FormCellListPicker3",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Styles": {
+								"Caption": "Caption"
+							},
+							"AllowMultipleSelection": true,
+							"AllowEmptySelection": false,
+							"Caption": "$(L,'PlannerGroup')",
+							"DataPaging": {
+								"ShowLoadingIndicator": true,
+								"LoadingIndicatorText": "$(L,'LoadingIndicator')",
+								"PageSize": 10
+							},
+							"PickerPrompt": "$(L,'PickerPrompt')",
+							"IsSelectedSectionEnabled": true,
+							"AllowDefaultValueIfOneItem": false,
+							"Search": {
+								"Enabled": true,
+								"Placeholder": "$(L,'SearchHolder')"
+							},
+							"PickerItems": "/Athena_PM_Mobility/Rules/Operation_Selection_Tile/PlannerGroupData.js"
+						},
+						{
+							"_Type": "Control.Type.FormCell.ListPicker",
+							"_Name": "FormCellListPicker2",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Styles": {
+								"Caption": "Caption"
+							},
+							"AllowMultipleSelection": true,
+							"AllowEmptySelection": true,
+							"Caption": "$(L,'FunLoc')",
+							"DataPaging": {
+								"ShowLoadingIndicator": true,
+								"LoadingIndicatorText": "$(L,'LoadingIndicator')",
+								"PageSize": 10
+							},
+							"PickerPrompt": "$(L,'PickerPrompt')",
+							"IsSelectedSectionEnabled": true,
+							"AllowDefaultValueIfOneItem": false,
+							"Search": {
+								"Enabled": true,
+								"Placeholder": "$(L,'SearchHolder')"
+							},
+							"PickerItems": "/Athena_PM_Mobility/Rules/Operation_Selection_Tile/FunLocationData.js"
+						},
+						{
+							"_Type": "Control.Type.FormCell.ListPicker",
+							"_Name": "FormCellListPicker4",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Styles": {
+								"Caption": "Caption"
+							},
+							"AllowMultipleSelection": true,
+							"AllowEmptySelection": true,
+							"Caption": "$(L,'WorkCenter')",
+							"DataPaging": {
+								"ShowLoadingIndicator": false,
+								"PageSize": 50
+							},
+							"PickerPrompt": "$(L,'PickerPrompt')",
+							"IsSelectedSectionEnabled": true,
+							"AllowDefaultValueIfOneItem": false,
+							"Search": {
+								"Enabled": true,
+								"Placeholder": "$(L,'SearchHolder')"
+							},
+							"PickerItems": "/Athena_PM_Mobility/Rules/Operation_Selection_Tile/PostResponsableData.js"
+						},
+						{
+							"Value": "/Athena_PM_Mobility/Rules/My_List_Tile/SetValueDateFrom.js",
+							"_Type": "Control.Type.FormCell.DatePicker",
+							"_Name": "FormCellDatePicker0",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Styles": {
+								"Caption": "Caption"
+							},
+							"Caption": "$(L,'From')",
+							"Mode": "Date"
+						},
+						{
+							"Value": "/Athena_PM_Mobility/Rules/My_List_Tile/SetValueDateTo.js",
+							"_Type": "Control.Type.FormCell.DatePicker",
+							"_Name": "FormCellDatePicker1",
+							"IsEditable": true,
+							"IsVisible": true,
+							"Styles": {
+								"Caption": "Caption"
+							},
+							"Caption": "$(L,'To')",
+							"Mode": "Date"
+						}
+					],
+					"Visible": true
+				}
+			]
+		}
+	],
+	"_Type": "Page",
+	"_Name": "Filters",
+	"Caption": "$(L,'Filter_page')",
+	"ActionBar": {
+		"Items": [
+			{
+				"_Name": "ActionBarItem0",
+				"Caption": "",
+				"Icon": "sap-icon://connected",
+				"Position": "Left",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "/Athena_PM_Mobility/Rules/ConnectivityStatus.js"
+			},
+			{
+				"_Name": "ActionBarItem1",
+				"Caption": "",
+				"Icon": "sap-icon://synchronize",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"Style": "icon"
+			}
+		],
+		"_Name": "ActionBar1"
+	},
+	"ToolBar": {
+		"Items": [
+			{
+				"Position": "Left",
+				"_Type": "Control.Type.ToolbarItem",
+				"_Name": "ToolbarItem0",
+				"Caption": "$(L,'FilterButton')",
+				"Enabled": true,
+				"Visible": true,
+				"Clickable": true,
+				"ItemType": "Normal",
+				"Style": "button",
+				"OnPress": "/Athena_PM_Mobility/Rules/Operation_Selection_Tile/Gr_Planner_Validation.js"
+			}
+		],
+		"Visible": true
+	}
+}

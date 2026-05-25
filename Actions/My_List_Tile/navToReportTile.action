@@ -1,0 +1,7 @@
+{
+	"_Type": "Action.Type.Navigation",
+	"ActionResult": {
+		"_Name": "navToReportTile"
+	},
+	"PageToOpen": "/Athena_PM_Mobility/Pages/My_List_Tile/Report_Tile.page"
+}

@@ -1,0 +1,8 @@
+{
+	"_Type": "Action.Type.Message",
+	"ActionResult": {
+		"_Name": "ReportTileVlidationMessage"
+	},
+	"Message": "$(L,'report_tile_validation_message')",
+	"OKCaption": "$(L,'oui')"
+}

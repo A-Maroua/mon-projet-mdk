@@ -1,0 +1,25 @@
+{
+    "mdk.uieditor": {
+        "left": {
+            "visible": true,
+            "width": 201
+        },
+        "right": {
+            "visible": true,
+            "width": 462
+        }
+    },
+    "mdk.bundlerExternals": [
+    
+        "@nativescript/core",
+        "mdk-core/controls/IControl",
+        "@nativescript/core/ui/label",
+        "@nativescript/core/color",
+        "mdk-core/observables/BaseObservable",
+        "tns-core-modules/data/observable",
+        "nativescript-ui-listview",
+        "tns-core-modules/ui/page",
+        "./multiple-model",
+        "tns-core-modules/data/observable"
+    ]
+}

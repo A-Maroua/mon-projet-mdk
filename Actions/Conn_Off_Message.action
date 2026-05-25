@@ -1,0 +1,8 @@
+{
+	"_Type": "Action.Type.ToastMessage",
+	"ActionResult": {
+		"_Name": "Conn_Off_Message"
+	},
+	"Message": "$(L,'conn_off_message')",
+	"Animated": true
+}

@@ -1,0 +1,7 @@
+{
+	"_Type": "Action.Type.Navigation",
+	"ActionResult": {
+		"_Name": "navToOperationsSelectionPage"
+	},
+	"PageToOpen": "/Athena_PM_Mobility/Pages/Operation_Selection_Tile/SelectionOperations.page"
+}

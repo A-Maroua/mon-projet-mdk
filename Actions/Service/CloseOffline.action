@@ -1,0 +1,10 @@
+{
+    "_Type": "Action.Type.OfflineOData.Close",
+    "Service": "/Athena_PM_Mobility/Services/PM_Mobility_Athena.service",
+    "Force": true,
+    "ActionResult": {
+        "_Name": "close"
+    },
+    "OnSuccess": "/Athena_PM_Mobility/Actions/Service/CloseOfflineSuccessMessage.action",
+    "OnFailure": "/Athena_PM_Mobility/Actions/Service/CloseOfflineFailureMessage.action"
+}

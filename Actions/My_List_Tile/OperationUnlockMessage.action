@@ -1,0 +1,10 @@
+{
+	"_Type": "Action.Type.Message",
+	"ActionResult": {
+		"_Name": "OperationUnlockMessage"
+	},
+	"Message": "$(L,'unlock_message')",
+	"OKCaption": "$(L,'oui')",
+	"OnOK": "/Athena_PM_Mobility/Actions/ClosePage.action",
+	"CancelCaption": "$(L,'cancel')"
+}

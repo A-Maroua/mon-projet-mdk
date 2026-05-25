@@ -1,0 +1,34 @@
+<edmx:Edmx xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData" Version="1.0">
+    <edmx:DataServices m:DataServiceVersion="2.0">
+        <Schema xmlns="http://schemas.microsoft.com/ado/2008/09/edm" Namespace="ZPM_MOBILITY_SERVICE_SRV" xml:lang="en" sap:schema-version="1">
+            <EntityType Name="Report" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="OperationNum"/>
+                    <PropertyRef Name="Counter"/>
+                </Key>
+                <Property Name="OperationNum" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Plan no.f.oper." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Counter" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Counter" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EntredBy" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Entered by" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="CreatedOn" Type="Edm.DateTime" Precision="8" sap:unicode="false" sap:label="Created on" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedBy" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Changed by" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedOn" Type="Edm.DateTime" Precision="8" sap:unicode="false" sap:label="Changed on" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Comp_Tech" Type="Edm.String" Nullable="false" MaxLength="80" sap:unicode="false" sap:label="Company / Techn." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DateDebut" Type="Edm.DateTime" Precision="8" sap:unicode="false" sap:label="Start date" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="CoreectiveAction" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Corrective actions" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PreventiveAcion" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="preventive actions" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ImpactQuality" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Quality impact" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SuppPlanAct" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="action plan support" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AccNum" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="N° action support" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Remplacements" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Replacements" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Equipment" Type="Edm.String" Nullable="false" MaxLength="18" sap:unicode="false" sap:label="Equipment" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="RemplDevenir" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Replacment dest." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EndDate" Type="Edm.DateTime" Precision="8" sap:unicode="false" sap:label="End Date" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityContainer Name="ZPM_MOBILITY_SERVICE_SRV_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx">
+                <EntitySet Name="ReportSet" EntityType="ZPM_MOBILITY_SERVICE_SRV.Report" sap:pageable="false" sap:content-version="1"/>
+            </EntityContainer>
+            <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="https://devs4coe-dev-pm-mobility-athena.cfapps.eu10.hana.ondemand.com/PM_Mobility_Athena/$metadata"/>
+            <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="latest-version" href="https://devs4coe-dev-pm-mobility-athena.cfapps.eu10.hana.ondemand.com/PM_Mobility_Athena/$metadata"/>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

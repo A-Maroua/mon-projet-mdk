@@ -1,0 +1,9 @@
+{
+	"_Type": "Action.Type.ToastMessage",
+	"ActionResult": {
+		"_Name": "ReportSaveSuccessMessage"
+	},
+	"OnSuccess": "/Athena_PM_Mobility/Actions/ClosePage.action",
+	"Message": "$(L,'Pointage_success')",
+	"Animated": true
+}
